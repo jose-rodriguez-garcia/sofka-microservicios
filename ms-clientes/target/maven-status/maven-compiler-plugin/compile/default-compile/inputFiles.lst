@@ -1,0 +1,14 @@
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\application\service\ClienteService.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\domain\model\Cliente.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\domain\model\Persona.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\domain\port\ClienteRepository.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\infrastructure\config\BeanConfig.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\infrastructure\config\RabbitConfig.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\infrastructure\controller\ClienteController.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\infrastructure\dto\ClienteDtos.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\infrastructure\entity\ClienteEntity.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\infrastructure\exception\GlobalExceptionHandler.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\infrastructure\messaging\ClienteEventPublisher.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\infrastructure\repository\ClienteJpaAdapter.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\infrastructure\repository\SpringDataClienteRepository.java
+C:\jose\sofka\ejercicio-tecnico-backend\sofka-microservicios\ms-clientes\src\main\java\com\sofka\msclientes\MsClientesApplication.java

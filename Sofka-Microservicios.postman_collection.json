@@ -1,0 +1,130 @@
+{
+  "info": {
+    "name": "Sofka-Microservicios",
+    "_postman_id": "a1b2c3d4-e5f6-7890-abcd-collection",
+    "description": "Endpoints /clientes, /cuentas, /movimientos, /reportes (v9.13.2 compatible)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Crear Cliente",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8081/clientes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "v1",
+            "clientes"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"Jose Lema\", \"genero\": \"M\", \"edad\": 30, \"identificacion\": \"CC1\", \"direccion\": \"Otavalo sn y principal\", \"telefono\": \"098254785\", \"clienteId\": \"jose\", \"contrasena\": \"1234\", \"estado\": true}"
+        }
+      }
+    },
+    {
+      "name": "Crear Cuenta (Jose Lema)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8082/cuentas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "v1",
+            "cuentas"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"numero\": \"478758\", \"tipo\": \"Ahorro\", \"saldoInicial\": 2000, \"estado\": true, \"clienteId\": \"jose\"}"
+        }
+      }
+    },
+    {
+      "name": "Registrar Movimiento (Retiro 575)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8082/movimientos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "v1",
+            "movimientos"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"cuentaId\": 1, \"tipo\": \"Retiro\", \"valor\": -575}"
+        }
+      }
+    },
+    {
+      "name": "Reporte por Fechas y Cliente",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8082/reportes?clienteId=jose&desde=2022-02-01T00:00:00Z&hasta=2022-02-28T23:59:59Z",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "api",
+            "v1",
+            "reportes"
+          ],
+          "query": [
+            {
+              "key": "clienteId",
+              "value": "jose"
+            },
+            {
+              "key": "desde",
+              "value": "2022-02-01T00:00:00Z"
+            },
+            {
+              "key": "hasta",
+              "value": "2022-02-28T23:59:59Z"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/cuentasdb}
+    username: ${SPRING_DATASOURCE_USERNAME:sofka}
+    password: ${SPRING_DATASOURCE_PASSWORD:sofka}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  rabbitmq:
+    host: ${SPRING_RABBITMQ_HOST:localhost}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
